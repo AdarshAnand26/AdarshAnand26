@@ -5,7 +5,9 @@ Computer Science Engineering student with experience in building full-stack and 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adarsh-anand-05792525a/)
 [![Twitter](https://img.shields.io/badge/Twitter(X)-%23000000.svg?logo=x&logoColor=white)](https://x.com/ad_anand0926)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=vercel&logoColor=white)](https://anandadarsh.netlify.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adarsh.ad91622@gmail.com)
+
 
 
 # 💻 Tech Stack:
